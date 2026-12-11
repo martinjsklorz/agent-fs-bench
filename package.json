@@ -1,0 +1,15 @@
+{
+  "name": "agent-fs-bench",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Is APFS the bottleneck for coding agents? Small-file and npm workload benchmark for macOS and Linux.",
+  "scripts": {
+    "bench:fs": "python3 bench_fs.py",
+    "bench:workload": "python3 bench_workload.py",
+    "report": "python3 report.py"
+  },
+  "engines": {
+    "node": ">=20",
+    "npm": ">=10"
+  }
+}
